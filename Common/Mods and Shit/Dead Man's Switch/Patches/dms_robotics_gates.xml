@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-    <!-- Drone tech waits for Hunter drones, VQE Dronetech and Microelectronics -->
     <Operation Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="DMS_UAVBasis"]/prerequisites</xpath>
@@ -12,7 +11,7 @@
         </value>
     </Operation>
 
-    <!-- Mechanoids waits for the end of each DMS mech branch (after the merges: Next-Gen Weaponry, Automatroid Basis, Mecha Gear, Ergonomics) -->
+    <!-- Mechanoids waits for the end of each DMS mech branch -->
     <Operation Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="BasicMechtech"]/prerequisites</xpath>
@@ -24,7 +23,6 @@
         </value>
     </Operation>
 
-    <!-- The Cluster transceiver item also needs Mechanoids -->
     <Operation Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/ThingDef[defName="DMS_MechLink"]/recipeMaker/researchPrerequisites</xpath>
@@ -49,7 +47,6 @@
         </value>
     </Operation>
 
-    <!-- Okhotnik turret needs Heavy turrets and Military Equipment -->
     <Operation Class="PatchOperationRemove">
         <success>Always</success>
         <xpath>Defs/ThingDef[defName="DMS_Turret_Okhotnik"]/researchPrerequisites</xpath>
@@ -65,7 +62,6 @@
         </value>
     </Operation>
 
-    <!-- Last Command starts with a Boid Controller instead of the Cluster transceiver, with Machining -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/ScenarioDef[defName="DMS_Scenario"]/scenario/parts/li[thingDef="DMS_MechLink"]/thingDef</xpath>
@@ -84,7 +80,6 @@
         </value>
     </Operation>
 
-    <!-- DMS player factions start Industrial -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/FactionDef[@Name="DMS_PlayerFactionBase"]/techLevel</xpath>

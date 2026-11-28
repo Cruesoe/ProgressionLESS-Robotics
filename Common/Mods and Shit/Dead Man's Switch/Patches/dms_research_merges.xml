@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-    <!-- Defense Equipment into Military Equipment -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/*/researchPrerequisites/li[.="DMS_EquipmentAdvanced"] | Defs/*/recipeMaker/researchPrerequisites/li[.="DMS_EquipmentAdvanced"] | Defs/ResearchProjectDef/prerequisites/li[.="DMS_EquipmentAdvanced"] | Defs/Vehicles.UpgradeTreeDef/nodes/li/researchPrerequisites/li[.="DMS_EquipmentAdvanced"]</xpath>
@@ -28,7 +27,6 @@
         <xpath>Defs/ResearchProjectDef[defName="DMS_EquipmentAdvanced"]</xpath>
     </Operation>
 
-    <!-- Legion into Automatroid Basis -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/*/researchPrerequisites/li[.="DMS_Legion"] | Defs/*/recipeMaker/researchPrerequisites/li[.="DMS_Legion"] | Defs/ResearchProjectDef/prerequisites/li[.="DMS_Legion"] | Defs/Vehicles.UpgradeTreeDef/nodes/li/researchPrerequisites/li[.="DMS_Legion"]</xpath>
@@ -55,7 +53,6 @@
         <xpath>Defs/ResearchProjectDef[defName="DMS_Legion"]</xpath>
     </Operation>
 
-    <!-- Battle Friends into Mecha Gear -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/*/researchPrerequisites/li[.="DMS_BattleFrame"] | Defs/*/recipeMaker/researchPrerequisites/li[.="DMS_BattleFrame"] | Defs/ResearchProjectDef/prerequisites/li[.="DMS_BattleFrame"] | Defs/Vehicles.UpgradeTreeDef/nodes/li/researchPrerequisites/li[.="DMS_BattleFrame"]</xpath>
@@ -82,7 +79,6 @@
         <xpath>Defs/ResearchProjectDef[defName="DMS_BattleFrame"]</xpath>
     </Operation>
 
-    <!-- Cluster Transceiver into Advanced control; Sterile materials moves onto its items -->
     <Operation Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/*[researchPrerequisites/li="DMS_Mechlink"]/researchPrerequisites | Defs/*/recipeMaker[researchPrerequisites/li="DMS_Mechlink"]/researchPrerequisites | Defs/*[researchPrerequisite="DMS_Mechlink"]/researchPrerequisites | Defs/*/recipeMaker[researchPrerequisite="DMS_Mechlink"]/researchPrerequisites | Defs/ResearchProjectDef[prerequisites/li="DMS_Mechlink"]/prerequisites</xpath>
@@ -123,7 +119,6 @@
         <xpath>Defs/ResearchProjectDef[defName="DMS_Mechlink"]</xpath>
     </Operation>
 
-    <!-- Specialized design into Ergonomics -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/*/researchPrerequisites/li[.="DMS_Ronin"] | Defs/*/recipeMaker/researchPrerequisites/li[.="DMS_Ronin"] | Defs/ResearchProjectDef/prerequisites/li[.="DMS_Ronin"] | Defs/Vehicles.UpgradeTreeDef/nodes/li/researchPrerequisites/li[.="DMS_Ronin"]</xpath>
@@ -157,7 +152,6 @@
         </value>
     </Operation>
 
-    <!-- Heavy Automatroid into Wetware Hypothesis -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/*/researchPrerequisites/li[.="DMS_HeavyAutomatroid"] | Defs/*/recipeMaker/researchPrerequisites/li[.="DMS_HeavyAutomatroid"] | Defs/ResearchProjectDef/prerequisites/li[.="DMS_HeavyAutomatroid"] | Defs/Vehicles.UpgradeTreeDef/nodes/li/researchPrerequisites/li[.="DMS_HeavyAutomatroid"]</xpath>
@@ -184,7 +178,6 @@
         <xpath>Defs/ResearchProjectDef[defName="DMS_HeavyAutomatroid"]</xpath>
     </Operation>
 
-    <!-- Artificial Muscle into Artificial Fiber; Sterile materials moves onto its items -->
     <Operation Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/*[researchPrerequisites/li="DMS_Artifuscle"]/researchPrerequisites | Defs/*/recipeMaker[researchPrerequisites/li="DMS_Artifuscle"]/researchPrerequisites | Defs/*[researchPrerequisite="DMS_Artifuscle"]/researchPrerequisites | Defs/*/recipeMaker[researchPrerequisite="DMS_Artifuscle"]/researchPrerequisites | Defs/ResearchProjectDef[prerequisites/li="DMS_Artifuscle"]/prerequisites</xpath>

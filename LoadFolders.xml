@@ -35,7 +35,6 @@
     <li IfModActiveAll="Aoba.DeadManSwitch.Core,Cephalopod.DeadManSwitch.Synthriada">Common/Mods and Shit/DMS Synthriada</li>
     <li IfModActiveAll="Aoba.DeadManSwitch.Core,ferny.BetterArchitect">Common/Mods and Shit/DMS Better Architect</li>
 
-    <!-- General -->
     <li IfModActive="ludeon.rimworld.odyssey">Common/Mods and Shit/Odyssey</li>
     <li IfModActiveAll="as1aw.morehunterdrones,ludeon.rimworld.odyssey">Common/Mods and Shit/More Hunter Drones</li>
     <li IfModActive="rabiosus.extinguisherdrone">Common/Mods and Shit/Extinguisher Drone</li>

@@ -176,7 +176,6 @@
         </value>
     </Operation>
 
-    <!-- Recipes Alpha Mechs adds with VE Books, VE Genetics and VE Fishing -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_Gestate_Librarian" or defName="AM_Gestate_Geneticor" or defName="AM_Gestate_Angler"]/researchPrerequisite</xpath>
