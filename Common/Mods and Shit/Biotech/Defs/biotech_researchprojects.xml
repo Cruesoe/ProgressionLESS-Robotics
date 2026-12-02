@@ -38,7 +38,7 @@
     <label>Elite mechanitor gear</label>
     <description>Manufacture integrator headsets and mechcommander helmets.</description>
     <baseCost>1500</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>14.00</researchViewX>
     <researchViewY>9.30</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -55,7 +55,7 @@
     <label>Mech booster</label>
     <description>Build a remote energy and computation enhancement device. Any friendly mechanoids in its effect radius will move and work faster.</description>
     <baseCost>1500</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>16.00</researchViewX>
     <researchViewY>9.30</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>

@@ -1,99 +1,130 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs">
-		<defName>Ferny_Centipedes</defName>
-		<label>Heavy combat mechs</label>
-		<description>Gestate heavy and ultra-heavy combat mechanoids.</description>
-		<baseCost>1500</baseCost>
-		<techLevel>Spacer</techLevel>
-		<researchViewX>16.00</researchViewX>
-		<researchViewY>7.90</researchViewY>
-		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
-		<requiredResearchFacilities>
-			<li>MultiAnalyzer</li>
-		</requiredResearchFacilities>
-		<prerequisites>
-			<li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
-		</prerequisites>
-	</ResearchProjectDef>
-	<ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs,el.invmech">
-		<defName>Ferny_Cyclops</defName>
-		<label>Front-line mechs</label>
-		<description>Gestate medium combat mechanoids that fight up close.</description>
-		<baseCost>1000</baseCost>
-		<techLevel>Spacer</techLevel>
-		<researchViewX>15.00</researchViewX>
-		<researchViewY>7.90</researchViewY>
-		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
-		<requiredResearchFacilities>
-			<li>MultiAnalyzer</li>
-		</requiredResearchFacilities>
-		<prerequisites>
-			<li MayRequire="ludeon.rimworld.biotech">StandardMechtech</li>
-		</prerequisites>
-	</ResearchProjectDef>
-	<ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,pal5k.logisticsmechanoid">
-		<defName>Ferny_Excavator</defName>
-		<label>Heavy labor mechs</label>
-		<description>Gestate mechanoids built for mining, drilling and hauling.</description>
-		<baseCost>1500</baseCost>
-		<techLevel>Spacer</techLevel>
-		<researchViewX>14.00</researchViewX>
-		<researchViewY>7.20</researchViewY>
-		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
-		<requiredResearchFacilities>
-			<li>MultiAnalyzer</li>
-		</requiredResearchFacilities>
-		<prerequisites>
-			<li MayRequire="ludeon.rimworld.biotech">StandardMechtech</li>
-		</prerequisites>
-	</ResearchProjectDef>
-	<ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,el.invmech">
-		<defName>Ferny_Fabricor</defName>
-		<label>Advanced labor mechs</label>
-		<description>Gestate advanced worker mechanoids for crafting and medical care.</description>
-		<baseCost>1500</baseCost>
-		<techLevel>Spacer</techLevel>
-		<researchViewX>16.00</researchViewX>
-		<researchViewY>7.20</researchViewY>
-		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
-		<requiredResearchFacilities>
-			<li>MultiAnalyzer</li>
-		</requiredResearchFacilities>
-		<prerequisites>
-			<li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
-		</prerequisites>
-	</ResearchProjectDef>
-	<ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs,el.invmech">
-		<defName>Ferny_Pikeman</defName>
-		<label>Ranged mechs</label>
-		<description>Gestate medium combat mechanoids that fight from range.</description>
-		<baseCost>1000</baseCost>
-		<techLevel>Spacer</techLevel>
-		<researchViewX>15.00</researchViewX>
-		<researchViewY>8.60</researchViewY>
-		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
-		<requiredResearchFacilities>
-			<li>MultiAnalyzer</li>
-		</requiredResearchFacilities>
-		<prerequisites>
-			<li MayRequire="ludeon.rimworld.biotech">StandardMechtech</li>
-		</prerequisites>
-	</ResearchProjectDef>
-	<ResearchProjectDef MayRequireAnyOf="sov.det.surrogatemech,gondragon.mechanoidwaiter,sarg.alphamechs">
-		<defName>Ferny_Surrogate</defName>
-		<label>Service mechs</label>
-		<description>Gestate mechanoids that care for children, serve customers and tend to the colony's daily needs.</description>
-		<baseCost>1000</baseCost>
-		<techLevel>Spacer</techLevel>
-		<researchViewX>15.00</researchViewX>
-		<researchViewY>7.20</researchViewY>
-		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
-		<requiredResearchFacilities>
-			<li>MultiAnalyzer</li>
-		</requiredResearchFacilities>
-		<prerequisites>
-			<li MayRequire="ludeon.rimworld.biotech">StandardMechtech</li>
-		</prerequisites>
-	</ResearchProjectDef>
-</Defs>
+  <ResearchProjectDef MayRequire="ludeon.rimworld.biotech">
+    <defName>Ferny_Centipedes</defName>
+    <label>Heavy combat mechs</label>
+    <description>Gestate heavy and ultra-heavy combat mechanoids.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>16.00</researchViewX>
+    <researchViewY>7.90</researchViewY>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs,el.invmech">
+    <defName>Ferny_Cyclops</defName>
+    <label>Front-line mechs</label>
+    <description>Gestate medium combat mechanoids that fight up close.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>15.00</researchViewX>
+    <researchViewY>7.90</researchViewY>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">StandardMechtech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,pal5k.logisticsmechanoid">
+    <defName>Ferny_Excavator</defName>
+    <label>Heavy labor mechs</label>
+    <description>Gestate mechanoids built for mining, drilling and hauling.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>14.00</researchViewX>
+    <researchViewY>7.20</researchViewY>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">StandardMechtech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef MayRequire="ludeon.rimworld.biotech">
+    <defName>Ferny_Fabricor</defName>
+    <label>Advanced labor mechs</label>
+    <description>Gestate advanced worker mechanoids for crafting and medical care.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Ultra</techLevel>
+    <researchViewX>16.00</researchViewX>
+    <researchViewY>7.20</researchViewY>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef MayRequireAnyOf="ludeon.rimworld.biotech,sarg.alphamechs,el.invmech">
+    <defName>Ferny_Pikeman</defName>
+    <label>Ranged mechs</label>
+    <description>Gestate medium combat mechanoids that fight from range.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>15.00</researchViewX>
+    <researchViewY>8.60</researchViewY>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">StandardMechtech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef MayRequireAnyOf="sov.det.surrogatemech,gondragon.mechanoidwaiter,sarg.alphamechs">
+    <defName>Ferny_Surrogate</defName>
+    <label>Service mechs</label>
+    <description>Gestate mechanoids that care for children, serve customers and tend to the colony's daily needs.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>15.00</researchViewX>
+    <researchViewY>7.20</researchViewY>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">StandardMechtech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef MayRequire="sarg.alphamechs">
+    <defName>Ferny_Phalanx</defName>
+    <label>Heavy assault mechs</label>
+    <description>Gestate heavy assault and siege mechanoids.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>17.00</researchViewX>
+    <researchViewY>7.90</researchViewY>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef MayRequireAnyOf="sarg.alphamechs,bart.em,el.invmech">
+    <defName>Ferny_Aide</defName>
+    <label>Specialist labor mechs</label>
+    <description>Gestate specialist worker mechanoids for drilling, research, cooking and assistance.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Spacer</techLevel>
+    <researchViewX>17.00</researchViewX>
+    <researchViewY>7.20</researchViewY>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
+    </prerequisites>
+  </ResearchProjectDef></Defs>

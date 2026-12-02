@@ -172,7 +172,7 @@
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_Mech_MasterChefRecipe"]</xpath>
         <value>
-            <researchPrerequisite>Ferny_Fabricor</researchPrerequisite>
+            <researchPrerequisite>Ferny_Aide</researchPrerequisite>
         </value>
     </Operation>
 
@@ -180,7 +180,7 @@
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_Gestate_Librarian" or defName="AM_Gestate_Geneticor" or defName="AM_Gestate_Angler"]/researchPrerequisite</xpath>
         <value>
-            <researchPrerequisite>Ferny_Fabricor</researchPrerequisite>
+            <researchPrerequisite>Ferny_Aide</researchPrerequisite>
         </value>
     </Operation>
 
@@ -240,28 +240,28 @@
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_LuxRecipe"]</xpath>
         <value>
-            <researchPrerequisite>Ferny_Centipedes</researchPrerequisite>
+            <researchPrerequisite>Ferny_Phalanx</researchPrerequisite>
         </value>
     </Operation>
     <Operation Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_MunifexRecipe"]</xpath>
         <value>
-            <researchPrerequisite>Ferny_Centipedes</researchPrerequisite>
+            <researchPrerequisite>Ferny_Phalanx</researchPrerequisite>
         </value>
     </Operation>
     <Operation Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_OptioRecipe"]</xpath>
         <value>
-            <researchPrerequisite>Ferny_Centipedes</researchPrerequisite>
+            <researchPrerequisite>Ferny_Phalanx</researchPrerequisite>
         </value>
     </Operation>
     <Operation Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_PolychoronRecipe"]</xpath>
         <value>
-            <researchPrerequisite>Ferny_Centipedes</researchPrerequisite>
+            <researchPrerequisite>Ferny_Phalanx</researchPrerequisite>
         </value>
     </Operation>
     <Operation Class="PatchOperationAdd">
@@ -276,7 +276,7 @@
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_DemolisherRecipe"]</xpath>
         <value>
-            <researchPrerequisite>Ferny_Centipedes</researchPrerequisite>
+            <researchPrerequisite>Ferny_Phalanx</researchPrerequisite>
         </value>
     </Operation>
 
@@ -284,7 +284,7 @@
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_FirewormRecipe"]</xpath>
         <value>
-            <researchPrerequisite>Ferny_Centipedes</researchPrerequisite>
+            <researchPrerequisite>Ferny_Phalanx</researchPrerequisite>
         </value>
     </Operation>
 
@@ -292,7 +292,7 @@
         <success>Always</success>
         <xpath>Defs/RecipeDef[defName="AM_PhalanxRecipe"]</xpath>
         <value>
-            <researchPrerequisite>Ferny_Centipedes</researchPrerequisite>
+            <researchPrerequisite>Ferny_Phalanx</researchPrerequisite>
         </value>
     </Operation>
 
