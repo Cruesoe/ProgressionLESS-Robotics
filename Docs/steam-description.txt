@@ -10,7 +10,7 @@
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Robotics adds up to [b]125 research projects[/b] depending on your mods. This fork groups them into [b]at most 43[/b], and the mechtech tiers keep their vanilla names:
+Progression: Robotics adds up to [b]125 research projects[/b] depending on your mods. This fork groups them into [b]at most 45[/b], and the mechtech tiers keep their vanilla names:
 [list]
 [*][b]Hunter pack[/b], [b]Hunter drone traps and packs[/b], [b]Extinguisher drone[/b], [b]Work drones[/b] and [b]Combat drones[/b] (Industrial).
 [*][b]Heavy labor[/b], [b]Service[/b], [b]Front-line[/b] and [b]Ranged mechs[/b]; [b]Advanced labor[/b], [b]Heavy combat[/b] and [b]Invader mechs[/b]; [b]War machines[/b]; [b]Mechanitor gear[/b] in three steps; [b]Mech booster and field devices[/b]; [b]Apex mechs[/b], [b]Conquerors[/b] and [b]Commander mechs[/b] (Spacer).

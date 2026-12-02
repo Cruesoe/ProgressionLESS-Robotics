@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-    <!-- electronic attack into electronic warfare -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/*/researchPrerequisites/li[.="DMSE_ElectronicAttack"] | Defs/*/recipeMaker/researchPrerequisites/li[.="DMSE_ElectronicAttack"] | Defs/ResearchProjectDef/prerequisites/li[.="DMSE_ElectronicAttack"] | Defs/Vehicles.UpgradeTreeDef/nodes/li/researchPrerequisites/li[.="DMSE_ElectronicAttack"]</xpath>
@@ -35,7 +34,6 @@
         </value>
     </Operation>
 
-    <!-- anti-ship missiles into basic missile engineering -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/*/researchPrerequisites/li[.="DMSE_AntishipMissiles"] | Defs/*/recipeMaker/researchPrerequisites/li[.="DMSE_AntishipMissiles"] | Defs/ResearchProjectDef/prerequisites/li[.="DMSE_AntishipMissiles"] | Defs/Vehicles.UpgradeTreeDef/nodes/li/researchPrerequisites/li[.="DMSE_AntishipMissiles"]</xpath>
@@ -69,7 +67,6 @@
         </value>
     </Operation>
 
-    <!-- Aerospace Applications into Microgravity Manufacturing -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/*/researchPrerequisites/li[.="DMSE_Aerospace"] | Defs/*/recipeMaker/researchPrerequisites/li[.="DMSE_Aerospace"] | Defs/ResearchProjectDef/prerequisites/li[.="DMSE_Aerospace"] | Defs/Vehicles.UpgradeTreeDef/nodes/li/researchPrerequisites/li[.="DMSE_Aerospace"]</xpath>

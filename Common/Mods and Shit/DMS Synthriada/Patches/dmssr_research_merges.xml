@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-    <!-- Breaking the Boundary into Heterogeneous bioengineering -->
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/*/researchPrerequisites/li[.="DMSSR_Xenogenetics"] | Defs/*/recipeMaker/researchPrerequisites/li[.="DMSSR_Xenogenetics"] | Defs/ResearchProjectDef/prerequisites/li[.="DMSSR_Xenogenetics"] | Defs/Vehicles.UpgradeTreeDef/nodes/li/researchPrerequisites/li[.="DMSSR_Xenogenetics"]</xpath>
@@ -35,7 +34,6 @@
         </value>
     </Operation>
 
-    <!-- Soliton theory needs Heavy Weaponry instead of nothing -->
     <Operation Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="DMSSR_Soliton"]/prerequisites</xpath>
