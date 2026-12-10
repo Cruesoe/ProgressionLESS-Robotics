@@ -127,4 +127,5 @@
     <prerequisites>
       <li MayRequire="ludeon.rimworld.biotech">HighMechtech</li>
     </prerequisites>
-  </ResearchProjectDef></Defs>
+  </ResearchProjectDef>
+</Defs>
