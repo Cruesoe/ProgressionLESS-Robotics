@@ -26,6 +26,10 @@
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="DMS_EquipmentAdvanced"]</xpath>
     </Operation>
+    <Operation Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>Defs/ResearchProjectDef[defName="DMS_EquipmentElite"]/prerequisites/li[.="DMS_EquipmentElite"]</xpath>
+    </Operation>
 
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
@@ -52,6 +56,10 @@
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="DMS_Legion"]</xpath>
     </Operation>
+    <Operation Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>Defs/ResearchProjectDef[defName="DMS_Automatroid"]/prerequisites/li[.="DMS_Automatroid"]</xpath>
+    </Operation>
 
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
@@ -77,6 +85,10 @@
     <Operation Class="PatchOperationRemove">
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="DMS_BattleFrame"]</xpath>
+    </Operation>
+    <Operation Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>Defs/ResearchProjectDef[defName="DMS_MechBasis"]/prerequisites/li[.="DMS_MechBasis"]</xpath>
     </Operation>
 
     <Operation Class="PatchOperationAdd">
@@ -118,6 +130,10 @@
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="DMS_Mechlink"]</xpath>
     </Operation>
+    <Operation Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>Defs/ResearchProjectDef[defName="DMS_AdvancedControl"]/prerequisites/li[.="DMS_AdvancedControl"]</xpath>
+    </Operation>
 
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
@@ -143,6 +159,10 @@
     <Operation Class="PatchOperationRemove">
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="DMS_Ronin"]</xpath>
+    </Operation>
+    <Operation Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>Defs/ResearchProjectDef[defName="DMS_HumanoidEngineering"]/prerequisites/li[.="DMS_HumanoidEngineering"]</xpath>
     </Operation>
     <Operation Class="PatchOperationReplace">
         <success>Always</success>
@@ -176,6 +196,10 @@
     <Operation Class="PatchOperationRemove">
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="DMS_HeavyAutomatroid"]</xpath>
+    </Operation>
+    <Operation Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>Defs/ResearchProjectDef[defName="DMS_Hypothesis"]/prerequisites/li[.="DMS_Hypothesis"]</xpath>
     </Operation>
 
     <Operation Class="PatchOperationAdd">
@@ -216,6 +240,10 @@
     <Operation Class="PatchOperationRemove">
         <success>Always</success>
         <xpath>Defs/ResearchProjectDef[defName="DMS_Artifuscle"]</xpath>
+    </Operation>
+    <Operation Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>Defs/ResearchProjectDef[defName="DMS_Plasfiber"]/prerequisites/li[.="DMS_Plasfiber"]</xpath>
     </Operation>
 
 </Patch>
