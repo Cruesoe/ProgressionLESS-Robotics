@@ -5,7 +5,7 @@
     <label>Conquerors</label>
     <description>Gestate conqueror infantry mechanoids armed with blasters, carbines or spitters.</description>
     <baseCost>2000</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>16.00</researchViewX>
     <researchViewY>10.70</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -21,7 +21,7 @@
     <label>Gazer emplacement</label>
     <description>Build a reinforced fixed laser emplacement around a salvaged gazer ocular emitter. When manually aimed within its frontal firing arc, it releases a devastating sun ray beam at extreme power cost.</description>
     <baseCost>2000</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>17.00</researchViewX>
     <researchViewY>12.10</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -37,7 +37,7 @@
     <label>Apex combat mechs</label>
     <description>Gestate the haze, lasher and pulse combat mechanoids.</description>
     <baseCost>2000</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>16.00</researchViewX>
     <researchViewY>11.40</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -53,7 +53,7 @@
     <label>Apex support mechs</label>
     <description>Gestate the frostivus, tinker and vassal support mechanoids.</description>
     <baseCost>2000</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>16.00</researchViewX>
     <researchViewY>12.10</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -69,7 +69,7 @@
     <label>Mech facilities</label>
     <description>Build mech repair stations, stasis chambers, gestator amplifiers and purifier stations.</description>
     <baseCost>2000</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>17.00</researchViewX>
     <researchViewY>10.70</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -85,7 +85,7 @@
     <label>Plasma whip</label>
     <description>Manufacture a plasma whip inspired by the Lasher mechanoid's weapon. It can damage and stun multiple targets at once, making it useful for holding back enemies at close range.</description>
     <baseCost>2000</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>17.00</researchViewX>
     <researchViewY>11.40</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>

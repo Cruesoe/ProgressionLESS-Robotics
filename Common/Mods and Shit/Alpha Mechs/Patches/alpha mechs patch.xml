@@ -491,4 +491,20 @@
 
 
 
+<Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="AM_WorkerStandardMechtech" or defName="AM_StandardMechtech" or defName="AM_HeavyMechtech"]/techLevel</xpath>
+    <value>
+        <techLevel>Spacer</techLevel>
+    </value>
+</Operation>
+
+<Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[(defName="AM_WorkerStandardMechtech" or defName="AM_StandardMechtech" or defName="AM_HeavyMechtech") and not(techLevel)]</xpath>
+    <value>
+        <techLevel>Spacer</techLevel>
+    </value>
+</Operation>
+
 </Patch>
