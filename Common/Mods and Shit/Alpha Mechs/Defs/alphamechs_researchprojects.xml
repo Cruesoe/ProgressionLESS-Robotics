@@ -5,7 +5,7 @@
     <label>Mech field boosters</label>
     <description>Build devices that boost the efficiency, protection and targeting of nearby friendly mechs.</description>
     <baseCost>2000</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>17.00</researchViewX>
     <researchViewY>9.30</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -21,7 +21,7 @@
     <label>Advanced mech field devices</label>
     <description>Build the mech disruptor and persistent mech booster.</description>
     <baseCost>4000</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>18.00</researchViewX>
     <researchViewY>9.30</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
@@ -37,7 +37,7 @@
     <label>Mech master helmet</label>
     <description>Manufacture a heavy power armor helmet packed with mechanitor-assistance gear. The mech master helmet drastically amplifies a mechanitor's bandwidth, while being as protective as a marine helmet.</description>
     <baseCost>4000</baseCost>
-    <techLevel>Spacer</techLevel>
+    <techLevel>Ultra</techLevel>
     <researchViewX>15.00</researchViewX>
     <researchViewY>9.30</researchViewY>
     <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
