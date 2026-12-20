@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-	<Operation Class="PatchOperationReplace">
-		<xpath>Defs/ThingDef[defName="SA_BurnoutMechlinkBoosterStarfire"]/label</xpath>
-		<value>
-			<label>starfire invoker</label>
-		</value>
-	</Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="SA_BurnoutMechlinkBoosterStarfire"]/label</xpath>
+    <value>
+      <label>starfire invoker</label>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ResearchProjectDef[defName="SA_Startech"]</xpath>
+    <value>
+      <techLevel>Ultra</techLevel>
+    </value>
+  </Operation>
 
 </Patch>
